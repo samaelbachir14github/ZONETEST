@@ -1,0 +1,6 @@
+/* Styles simples pour le template */
+body { background: #f7f9fc; color: #213547; }
+.stat-card { border-left: 4px solid #0d6efd; }
+.card h6 { margin: 0; font-weight: 600; color: #6c757d; }
+table td, table th { vertical-align: middle; }
+.container h1 { font-weight: 600; }
